@@ -163,6 +163,12 @@ Tested with Pipecat v1.16.0 (`pipecat-ai`).
   Ambassador. GMI Cloud is the service provider; this package is not
   maintained by the Pipecat team or by GMI Cloud.
 
+## Audio sample
+
+Hear what the service produces: [inworld-tts-2, voice Dennis](assets/samples/inworld-tts-2-dennis.mp3) (11.3 s, MP3).
+
+Generated live 2026-11-26 with pipecat-gmicloud 0.1.0 in a real Pipecat pipeline, model , voice . Text spoken: "Hello! This is pipecat-gmicloud, GMI Cloud voices for your Pipecat voice agents. One service gives you two hundred and eighty two voices, in over two hundred languages, in real time."
+
 ## License
 
 BSD-2-Clause, same spirit as Pipecat. See [LICENSE](LICENSE).
